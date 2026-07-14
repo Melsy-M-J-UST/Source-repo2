@@ -1,0 +1,360 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\middlewares\\mymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\middlewares\\mymiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612071125_addedfulltimeemployeetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612071125_addedfulltimeemployeetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\models\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\models\\fulltimeemployee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612065617_contactinfoaddedforenquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612065617_contactinfoaddedforenquiry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612065056_changefkname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612065056_changefkname.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612064150_seeddatatodepartmenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612064150_seeddatatodepartmenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612064029_seeddatatomigrationtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612064029_seeddatatomigrationtable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612062011_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612062011_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612063007_seedingdatatoemployeetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612063007_seedingdatatoemployeetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\migrations\\20260612063313_adddepartmenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\migrations\\20260612063313_adddepartmenttable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\employeeapp.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\employeeapp.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|c:\\users\\310054\\source\\repos\\employeeapp\\employeeapp.api\\employeeapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4FE86887-5370-BEE6-70F2-476C725D7719}|EmployeeApp.API\\EmployeeApp.API.csproj|solutionrelative:employeeapp.api\\employeeapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:19:07.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:07:37.28Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Middlewares\\MyMiddleware.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Middlewares\\MyMiddleware.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Middlewares\\MyMiddleware.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Middlewares\\MyMiddleware.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBAAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:38:34.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\Department.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:30:23.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Program.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Program.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Program.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Program.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:25:00.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EmployeeApp.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T04:24:33.04Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20260612071125_AddedFullTimeEmployeeTable.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612071125_AddedFullTimeEmployeeTable.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612071125_AddedFullTimeEmployeeTable.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612071125_AddedFullTimeEmployeeTable.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612071125_AddedFullTimeEmployeeTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T07:11:27.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260612065617_ContactInfoAddedForEnquiry.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612065617_ContactInfoAddedForEnquiry.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612065617_ContactInfoAddedForEnquiry.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612065617_ContactInfoAddedForEnquiry.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612065617_ContactInfoAddedForEnquiry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:56:19.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FullTimeEmployee.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\FullTimeEmployee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Models\\FullTimeEmployee.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\FullTimeEmployee.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Models\\FullTimeEmployee.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAsAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:56:57.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20260612065056_ChangeFKName.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612065056_ChangeFKName.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612065056_ChangeFKName.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612065056_ChangeFKName.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612065056_ChangeFKName.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:50:58.385Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260612064150_SeedDataToDepartmentTable.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612064150_SeedDataToDepartmentTable.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612064150_SeedDataToDepartmentTable.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612064150_SeedDataToDepartmentTable.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612064150_SeedDataToDepartmentTable.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:41:52.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Models\\Employee.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Models\\Employee.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwBgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T05:56:35.431Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260612064029_SeedDataToMigrationTable.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612064029_SeedDataToMigrationTable.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612064029_SeedDataToMigrationTable.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612064029_SeedDataToMigrationTable.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612064029_SeedDataToMigrationTable.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:40:31.629Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20260612062011_Initial.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612062011_Initial.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612062011_Initial.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612062011_Initial.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612062011_Initial.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:20:12.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "20260612063007_SeedingDataToEmployeeTable.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612063007_SeedingDataToEmployeeTable.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612063007_SeedingDataToEmployeeTable.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612063007_SeedingDataToEmployeeTable.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612063007_SeedingDataToEmployeeTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:30:09.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20260612063313_AddDepartmentTable.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612063313_AddDepartmentTable.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\Migrations\\20260612063313_AddDepartmentTable.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\Migrations\\20260612063313_AddDepartmentTable.cs",
+              "RelativeToolTip": "EmployeeApp.API\\Migrations\\20260612063313_AddDepartmentTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-12T06:33:15.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\appsettings.json",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\appsettings.json",
+              "RelativeToolTip": "EmployeeApp.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-11T04:24:17.066Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "EmployeeApp.API.http",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\EmployeeApp.API.http",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\EmployeeApp.API.http",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\EmployeeApp.API.http",
+              "RelativeToolTip": "EmployeeApp.API\\EmployeeApp.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-06-11T04:24:50.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\WeatherForecast.cs",
+              "RelativeToolTip": "EmployeeApp.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T04:23:05.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "EmployeeApp.API.csproj",
+              "DocumentMoniker": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\EmployeeApp.API.csproj",
+              "RelativeDocumentMoniker": "EmployeeApp.API\\EmployeeApp.API.csproj",
+              "ToolTip": "C:\\Users\\310054\\source\\repos\\EmployeeApp\\EmployeeApp.API\\EmployeeApp.API.csproj",
+              "RelativeToolTip": "EmployeeApp.API\\EmployeeApp.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-06-11T04:14:40.253Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
